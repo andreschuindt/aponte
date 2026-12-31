@@ -343,3 +343,5 @@
 @media(max-width:900px){.gifts-panel{grid-template-columns:1fr;gap:34px;padding:40px 30px}.gifts-visual img{width:min(100%,420px)}}
 @media(max-width:640px){.gifts-section{padding:52px 0 68px}.gifts-panel{padding:34px 22px}.gifts-cards{grid-template-columns:1fr}.gifts-btn{width:100%;justify-content:center;padding:19px 14px;font-size:12px}.cta-card{padding:24px 20px}.cta-card-title{font-size:30px}.plan-promo strong{font-size:22px}}
 @media(prefers-reduced-motion:reduce){.gifts-btn{transition:none}.gifts-btn:hover{transform:none}}
+
+.bonus-overline{line-height:1.9;max-width:560px}
