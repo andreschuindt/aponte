@@ -97,6 +97,13 @@
     @media(max-width:960px){.hero-grid,.group-grid{grid-template-columns:1fr}.cards{grid-template-columns:1fr 1fr}.steps{grid-template-columns:1fr}.photo-wrap{width:min(100%,400px)}.photo-arch img{height:460px}.brand{margin-bottom:42px}}
     @media(max-width:640px){.shell{width:calc(100% - 32px)}.hero{padding:26px 0 58px}h1{font-size:58px}.lead{font-size:15.5px}.cta{width:100%;padding:20px 14px;font-size:13px}.cards{grid-template-columns:1fr}section{padding:62px 0}.photo-card{left:12px;bottom:16px;max-width:250px}.photo-badge{right:8px}.photo-arch img{height:430px}.quote{padding:28px 24px}.quote p{font-size:31px}.sticky{display:block}footer{padding-bottom:104px}}
     @media(prefers-reduced-motion:reduce){.cta{transition:none}.cta:hover{transform:none}html{scroll-behavior:auto}}
+  
+    /* Assinatura integrada na foto, como no site oficial */
+    .photo-card{left:0;right:0;bottom:0;max-width:none;padding:72px 26px 22px;border-radius:0 0 13px 13px;background:linear-gradient(180deg,rgba(28,23,34,0) 0%,rgba(28,23,34,.58) 42%,rgba(28,23,34,.94) 100%);color:#fffaf2;box-shadow:none;pointer-events:none}
+    .photo-card:before{content:"";display:block;width:42px;height:1px;background:#e5c49c;margin-bottom:12px}
+    .photo-card strong{font-size:29px;text-shadow:0 2px 18px rgba(0,0,0,.35)}
+    .photo-card small{font-size:11px;line-height:1.65;color:#eadfe8;max-width:360px;margin-top:6px}
+    @media(max-width:640px){.photo-card{left:0;bottom:0;max-width:none;padding:62px 20px 18px}.photo-card strong{font-size:26px}.photo-card small{font-size:10.5px;max-width:300px}}
   </style>
 </head>
 <body>
